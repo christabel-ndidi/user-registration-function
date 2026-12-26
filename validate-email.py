@@ -1,4 +1,5 @@
 top_level_domains=['.org', '.net', '.edu', '.ac', '.uk', '.com']
+
 def validate_email(email):
     """Checks that the email address is in a valid format, has a username greater than 1 character, an '@' symbol, and an allowed domain that is in the `top_level_domains` variable.
 
@@ -24,8 +25,8 @@ def validate_email(email):
     if not domain_part.endswith(tuple(top_level_domains)): #quick conversion because endswith does not accept lists
         return False
     
-    else:
-        return True
+    
+    return True
 
 #checks
 if __name__=="__main__":
